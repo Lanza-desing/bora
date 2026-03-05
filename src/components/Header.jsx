@@ -1,10 +1,15 @@
-import React from "react";
+import { Link } from 'react-router-dom';
 
-export default function Header() {
+const Header = () => {
   return (
-    <header className="header">
-      <h1>Gerenciador de Eventos</h1>
-      <p className="sub">React JSX + Rotas + Props + State</p>
+    <header className="main-header">
+      <h1>Bora?</h1>
+      <nav>
+        <Link to="/">Início</Link>
+        <Link to="/cadastrar">Criar Evento</Link>
+      </nav>
     </header>
   );
-}
+};
+
+export default Header;
